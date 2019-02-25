@@ -1,13 +1,13 @@
 Maquettes réalisées à l'aide Balsamiq
 
 # Page d'accueil
-![](https://i.imgur.com/12sY2Ix.png)
+![](https://i.imgur.com/QBW93x5.png)
 
 # Acheter des PIX
-![](https://i.imgur.com/Q7ToLRQ.png)
+![](https://i.imgur.com/NtIusB4.png)
 
 # Page d'affichage d'un canvas
-![](https://i.imgur.com/6bvIPHh.png)
+![](https://i.imgur.com/f56JTxH.png)
 
 # Création d'un nouveau canvas
 ![](https://i.imgur.com/0DoNZTN.png)
