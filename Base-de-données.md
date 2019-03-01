@@ -1,5 +1,5 @@
 # MCD
-![](https://i.imgur.com/WcwRXH2.png)
+![](https://i.imgur.com/aEQUp1o.png)
 
 # MLD
-![](https://i.imgur.com/DnUSEnB.png)
+![](https://i.imgur.com/m9Wcqjl.png)
