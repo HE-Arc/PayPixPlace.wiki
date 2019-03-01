@@ -8,5 +8,4 @@
     - /private --> my place
       - /[id]
   - /purchase_pix
-    - /validate
   - /create_canvas
