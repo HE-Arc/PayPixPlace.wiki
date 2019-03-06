@@ -1,5 +1,9 @@
 - /PayPixPlace.he-arc.ch
   - / --> home
+  - /accounts
+    - /login
+    - /logout
+    - /register
   - /canvas --> home
     - /public --> home
       - /[id]
