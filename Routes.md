@@ -1,15 +1,13 @@
 - /PayPixPlace.he-arc.ch
-  - / --> /canvas/public/
+  - /
   - /login
   - /logout
   - /register
   - /profile
-  - /canvas --> /canvas/public/
-    - /public --> home
-      - /[id]
+  - /canvas
+    - /public
     - /community
-      - /[id]
     - /private
-      - /[id]
+    - /[id]
   - /purchase_pix
   - /create_canvas
