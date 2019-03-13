@@ -5,9 +5,9 @@
   - /register
   - /profile
   - /canvas
+    - /create
     - /public
     - /community
     - /private
     - /[id]
   - /purchase_pix
-  - /create_canvas
