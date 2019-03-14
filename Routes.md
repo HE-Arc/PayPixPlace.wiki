@@ -8,6 +8,5 @@
     - /create
     - /public
     - /community
-    - /private
     - /[id]
   - /purchase_pix
