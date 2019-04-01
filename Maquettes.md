@@ -1,4 +1,4 @@
-Ces maquettes nous ont été utiles lors de la phase de conception et en début de projet.
+Ces maquettes nous ont été utiles lors de la phase de conception et en début de projet.  
 Maquettes réalisées à l'aide Balsamiq
 
 # Page d'accueil
