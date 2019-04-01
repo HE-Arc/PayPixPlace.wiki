@@ -11,5 +11,6 @@ Au début du projet nous avons décidé de réaliser plusieurs document afin de 
 - [Maquettes](Maquettes)
 - [Routes](Routes) --> voir les fichiers routes du projet pour voir les modifications
 - [Spécifications détaillées](Spécifications-détaillées)
+- [Cahier des charges](Cahier-des-charges)
 
 ## 3. Améliorations possibles
