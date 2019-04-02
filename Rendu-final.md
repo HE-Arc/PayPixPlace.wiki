@@ -31,4 +31,6 @@ DATABASES = {
     }
 }
 ```  
-Avec toutes les informations passant par des variables d’environnement.
+Avec toutes les informations passant par des variables d’environnement.  
+
+Nous ne l'avons pas fait dans la version actuellement déployée car nous avons des dessins très jolies et nous ne voulions pas les perdre.
