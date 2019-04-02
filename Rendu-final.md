@@ -14,8 +14,9 @@ Au début du projet nous avons décidé de réaliser plusieurs documents afin de
 - [Cahier des charges](Cahier-des-charges)
 
 ## 3. Améliorations possibles
-Discutées lors de la présentation du projet.
+La plus part des points ont été abordés lors de la présentation du projet.
 
+### Déploiement Postgresql
 Pour une version plus optimale, il faudrait mettre la base de données sur Postgresql. Car notre application génère beaucoup de transactions sur la base. Cela peut être fait de la manière suivante:  
 En installant `pip install psycopg2`  
 Et dans les settings:
