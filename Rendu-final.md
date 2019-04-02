@@ -15,3 +15,20 @@ Au début du projet nous avons décidé de réaliser plusieurs documents afin de
 
 ## 3. Améliorations possibles
 Discutées lors de la présentation du projet.
+
+Pour une version plus optimale, il faudrait mettre la base de données sur Postgresql. Car notre application génère beaucoup de transactions sur la base. Cela peut être fait de la manière suivante:  
+En installant `pip install psycopg2`  
+Et dans les settings:
+```py
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql_psycopg2',
+        'NAME': os.getenv('GROUPNAME', 'paypixplace'),
+        'USER': os.getenv('GROUPNAME', 'paypixplace'),
+        'PASSWORD': os.getenv('PASSWORD', 'password'),
+        'HOST': os.getenv('POSTGRES_HOST', 'localhost'),
+        'PORT': os.getenv('POSTGRES_PORT', 5432),
+    }
+}
+```  
+Avec toutes les informations passant par des variables d’environnement.
